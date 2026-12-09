@@ -1,0 +1,8 @@
+Payment Posting Policy — Retail Auto Loans and Leases
+
+Payments are posted in this order: accrued interest first, then principal, then
+fees. A payment received before 11:59 PM Eastern on a business day is credited
+the same day. Autopay payments are drafted on the due date; if the due date
+falls on a weekend or holiday, the draft occurs the next business day.
+Partial payments are held in suspense until they equal a full monthly payment,
+unless the customer instructs otherwise.
